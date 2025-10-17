@@ -38,7 +38,7 @@ akun baru dan login!
 
 
 ### Hasil Praktikum
-<img width="1920" height="996" alt="image" src="https://github.com/user-attachments/assets/ce7fc535-d848-4b63-9852-ba0142a3d553" />
+<<img width="1354" height="671" alt="image" src="https://github.com/user-attachments/assets/d1c1b9fa-33e2-4b80-a34c-8e993188c15c" />
 
 
 ## Kesimpulan
